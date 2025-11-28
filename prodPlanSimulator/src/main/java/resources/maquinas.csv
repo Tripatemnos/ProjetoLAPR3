@@ -1,0 +1,11 @@
+id_machine,name_oper,time
+machine1,cutting,5
+machine2,drilling,3
+machine3,polishing,4
+machine4,welding,6
+machine5,painting,2
+machine6,assembly,8
+machine7,inspection,1
+machine8,packaging,3
+machine9,testing,7
+machine10,shipping,4

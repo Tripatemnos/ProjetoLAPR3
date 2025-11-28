@@ -1,0 +1,58 @@
+@startuml
+'title Use Case Diagram
+
+left to right direction
+'bdad
+usecase "USBD1 - Create Glossary" as USBD1
+usecase "USBD2 - Create Logical Model" as USBD2
+usecase "USBD3 - Create Physical Model" as USBD3
+usecase "USBD4 - Import Data from Legacy System" as USBD4
+usecase "USBD5 - Know Orders to be Delivered for Each Product" as USBD5
+usecase "USBD6 - Know Types of Workstations Used in Order" as USBD6
+usecase "USBD7 - Know the Components to be Ordered for an Order" as USBD7
+usecase "USBD8 - Know the Operations the Factory Supports" as USBD8
+usecase "USBD9 - Get the Operations Sequence and WorkstationType from BOO" as USBD9
+'esinf
+usecase "USEI1 - Define the Data Structure for csv Files" as USEI1
+usecase "USEI2 - Implement Simulator to Process Items" as USEI2
+usecase "USEI3 - Calculate the total production time for the items" as USEI3
+usecase "USEI4 - Calculate execution times by each operation" as USEI4
+usecase "USEI5 - Present Sorted list of Workstations with the total time of operation" as USEI5
+usecase "USEI6 - Present average execution times per operation and waiting times" as USEI6
+usecase "USEI7 - Create List representing the flow dependency in descending order of process items" as USEI7
+usecase "USEI8 - Improvement to the Simulator according to their priority" as USEI8
+'lapr
+usecase "USLP1 - Create a Domain Model" as  USLP1
+usecase "USLP2 - Create a user-friendly text-based interface" as  USLP2
+usecase "USLP3 - Visualize the Product Structure" as  USLP3
+
+actor "Product Owner" as PO
+
+PO --> USBD1
+PO --> USBD2
+PO --> USBD3
+PO --> USBD4
+PO --> USLP1
+PO --> USLP2
+PO --> USLP3
+
+actor "Production Manager" as PM
+
+PM --> USBD5
+PM --> USBD6
+PM --> USBD7
+PM --> USEI1
+PM --> USEI2
+PM --> USEI3
+PM --> USEI4
+PM --> USEI5
+PM --> USEI6
+PM --> USEI7
+PM --> USEI8
+
+actor "Plant Floor Manager" as PFM
+
+PFM --> USBD8
+PFM --> USBD9
+
+@enduml

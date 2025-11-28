@@ -1,0 +1,4 @@
+State,Operation Designation,Operation Number,Timestamp,Temperature,Humidity
+OP,Cutting,15,2025-01-05 15:49:44,25.00,60.00
+ON,Drilling,12,2025-01-05 15:49:44,23.50,55.00
+OFF,Polishing,8,2025-01-05 15:49:44,26.00,65.00

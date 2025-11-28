@@ -1,0 +1,40 @@
+@startuml
+'title Use Case Diagram
+
+left to right direction
+
+usecase "USBD1 - Create Glossary" as USBD1
+usecase "USBD2 - Create Logical Model" as USBD2
+usecase "USBD3 - Create Physical Model" as USBD3
+usecase "USBD4 - Import Data from Legacy System" as USBD4
+usecase "USBD5 - Know Orders to be Delivered for Each Product" as USBD5
+usecase "USBD6 - Know Types of Workstations Used in Order" as USBD6
+usecase "USBD7 - Know the Components to be Ordered for an Order" as USBD7
+usecase "USBD8 - Know the Operations the Factory Supports" as USBD8
+usecase "USBD9 - Get the Operations Sequence and WorkstationType from BOO" as USBD9
+usecase "USEI1 - Define the Data Structure for csv Files" as USEI1
+usecase "USEI2 - Implement Simulator to Process Items" as USEI2
+
+actor "Product Owner" as pdw
+
+pdw --> USBD1
+pdw --> USBD2
+pdw --> USBD3
+pdw --> USBD4
+
+actor "Production Manager" as pdm
+
+pdm --> USBD5
+pdm --> USBD6
+pdm --> USBD7
+pdm --> USEI1
+pdm --> USEI2
+
+actor "Plant Floor Manager" as pfm
+
+pfm --> USBD8
+pfm --> USBD9
+
+'actor "Administrator" as adm
+
+@enduml

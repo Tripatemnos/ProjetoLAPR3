@@ -1,0 +1,193 @@
+<svg width="700px" height="214px"
+ viewBox="0.00 0.00 1557.68 476.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1.0 1.0) rotate(0.0) translate(4.0 472.0)">
+<title>BOM</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-472 1553.68,-472 1553.68,4 -4,4"/>
+<!-- varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0 -->
+<g id="node1" class="node">
+<title>varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="538.84" cy="-450" rx="199.05" ry="18"/>
+<text text-anchor="middle" x="538.84" y="-445.8" font-family="Times,serif" font-size="14.00">varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0</text>
+</g>
+<!-- varnish &#45;qt: 0.125 -->
+<g id="node2" class="node">
+<title>varnish &#45;qt: 0.125</title>
+<polygon fill="none" stroke="black" points="481.78,-378 435.81,-396 343.88,-396 297.91,-378 343.88,-360 435.81,-360 481.78,-378"/>
+<text text-anchor="middle" x="389.84" y="-373.8" font-family="Times,serif" font-size="14.00">varnish &#45;qt: 0.125</text>
+</g>
+<!-- varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0&#45;&gt;varnish &#45;qt: 0.125 -->
+<g id="edge2" class="edge">
+<title>varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0&#45;&gt;varnish &#45;qt: 0.125</title>
+<path fill="none" stroke="black" d="M503.15,-432.23C482.81,-422.68 457.12,-410.61 435.34,-400.38"/>
+<polygon fill="black" stroke="black" points="436.82,-397.2 426.28,-396.12 433.84,-403.54 436.82,-397.2"/>
+</g>
+<!-- assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0 -->
+<g id="node3" class="node">
+<title>assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="688.84" cy="-378" rx="189.22" ry="18"/>
+<text text-anchor="middle" x="688.84" y="-373.8" font-family="Times,serif" font-size="14.00">assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0</text>
+</g>
+<!-- varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0&#45;&gt;assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0 -->
+<g id="edge1" class="edge">
+<title>varnish bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; finished bench &#45;qt: 1.0&#45;&gt;assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M574.77,-432.23C595.48,-422.57 621.69,-410.34 643.77,-400.04"/>
+<polygon fill="black" stroke="black" points="645.37,-403.15 652.95,-395.75 642.41,-396.81 645.37,-403.15"/>
+</g>
+<!-- fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0 -->
+<g id="node4" class="node">
+<title>fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="405.84" cy="-306" rx="209.47" ry="18"/>
+<text text-anchor="middle" x="405.84" y="-301.8" font-family="Times,serif" font-size="14.00">fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0</text>
+</g>
+<!-- assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0&#45;&gt;fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0 -->
+<g id="edge4" class="edge">
+<title>assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0&#45;&gt;fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M624.27,-361.03C581.65,-350.49 525.66,-336.64 481.04,-325.6"/>
+<polygon fill="black" stroke="black" points="481.66,-322.15 471.12,-323.15 479.98,-328.94 481.66,-322.15"/>
+</g>
+<!-- fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0 -->
+<g id="node11" class="node">
+<title>fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="971.84" cy="-306" rx="211.27" ry="18"/>
+<text text-anchor="middle" x="971.84" y="-301.8" font-family="Times,serif" font-size="14.00">fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0</text>
+</g>
+<!-- assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0&#45;&gt;fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0 -->
+<g id="edge3" class="edge">
+<title>assemble bench &#160;&#45;qt: 1.0 &#45;&#45;&#45; raw bench &#45;qt: 1.0&#45;&gt;fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M753.41,-361.03C796.03,-350.49 852.03,-336.64 896.65,-325.6"/>
+<polygon fill="black" stroke="black" points="897.7,-328.94 906.57,-323.15 896.02,-322.15 897.7,-328.94"/>
+</g>
+<!-- nut M16 &#45;qt: 4.0 -->
+<g id="node5" class="node">
+<title>nut M16 &#45;qt: 4.0</title>
+<polygon fill="none" stroke="black" points="171.53,-234 128.69,-252 43,-252 0.16,-234 43,-216 128.69,-216 171.53,-234"/>
+<text text-anchor="middle" x="85.84" y="-229.8" font-family="Times,serif" font-size="14.00">nut M16 &#45;qt: 4.0</text>
+</g>
+<!-- fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0&#45;&gt;nut M16 &#45;qt: 4.0 -->
+<g id="edge7" class="edge">
+<title>fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0&#45;&gt;nut M16 &#45;qt: 4.0</title>
+<path fill="none" stroke="black" d="M333.23,-289.12C278.31,-277.1 203.59,-260.76 150.67,-249.18"/>
+<polygon fill="black" stroke="black" points="151.24,-245.72 140.73,-247.01 149.75,-252.56 151.24,-245.72"/>
+</g>
+<!-- bolt M6 &#45;qt: 12.0 -->
+<g id="node6" class="node">
+<title>bolt M6 &#45;qt: 12.0</title>
+<polygon fill="none" stroke="black" points="367.73,-234 323.29,-252 234.4,-252 189.96,-234 234.4,-216 323.29,-216 367.73,-234"/>
+<text text-anchor="middle" x="278.84" y="-229.8" font-family="Times,serif" font-size="14.00">bolt M6 &#45;qt: 12.0</text>
+</g>
+<!-- fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0&#45;&gt;bolt M6 &#45;qt: 12.0 -->
+<g id="edge6" class="edge">
+<title>fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0&#45;&gt;bolt M6 &#45;qt: 12.0</title>
+<path fill="none" stroke="black" d="M375.1,-288.05C358.22,-278.75 337.09,-267.11 318.93,-257.1"/>
+<polygon fill="black" stroke="black" points="320.19,-253.79 309.74,-252.03 316.81,-259.92 320.19,-253.79"/>
+</g>
+<!-- drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0 -->
+<g id="node7" class="node">
+<title>drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="605.84" cy="-234" rx="220.45" ry="18"/>
+<text text-anchor="middle" x="605.84" y="-229.8" font-family="Times,serif" font-size="14.00">drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0</text>
+</g>
+<!-- fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0&#45;&gt;drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0 -->
+<g id="edge5" class="edge">
+<title>fix nut M16 21 &#45;qt: 1.0 &#45;&#45;&#45; bench seat w/nut &#45;qt: 1.0&#45;&gt;drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M453.24,-288.41C481.9,-278.38 518.63,-265.52 548.87,-254.94"/>
+<polygon fill="black" stroke="black" points="550.16,-258.2 558.44,-251.59 547.85,-251.59 550.16,-258.2"/>
+</g>
+<!-- polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0 -->
+<g id="node8" class="node">
+<title>polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="605.84" cy="-162" rx="230.85" ry="18"/>
+<text text-anchor="middle" x="605.84" y="-157.8" font-family="Times,serif" font-size="14.00">polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0</text>
+</g>
+<!-- drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0&#45;&gt;polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0 -->
+<g id="edge8" class="edge">
+<title>drill bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; bench seat w/holes &#45;qt: 1.0&#45;&gt;polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M605.84,-215.7C605.84,-207.98 605.84,-198.71 605.84,-190.11"/>
+<polygon fill="black" stroke="black" points="609.34,-190.1 605.84,-180.1 602.34,-190.1 609.34,-190.1"/>
+</g>
+<!-- cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0 -->
+<g id="node9" class="node">
+<title>cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="605.84" cy="-90" rx="198.4" ry="18"/>
+<text text-anchor="middle" x="605.84" y="-85.8" font-family="Times,serif" font-size="14.00">cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0</text>
+</g>
+<!-- polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0&#45;&gt;cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0 -->
+<g id="edge9" class="edge">
+<title>polish bench seat &#160;&#45;qt: 1.0 &#45;&#45;&#45; polished bench seat &#45;qt: 1.0&#45;&gt;cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M605.84,-143.7C605.84,-135.98 605.84,-126.71 605.84,-118.11"/>
+<polygon fill="black" stroke="black" points="609.34,-118.1 605.84,-108.1 602.34,-118.1 609.34,-118.1"/>
+</g>
+<!-- wood 3cm &#45;qt: 0.0576 -->
+<g id="node10" class="node">
+<title>wood 3cm &#45;qt: 0.0576</title>
+<polygon fill="none" stroke="black" points="717.31,-18 661.58,-36 550.11,-36 494.38,-18 550.11,0 661.58,0 717.31,-18"/>
+<text text-anchor="middle" x="605.84" y="-13.8" font-family="Times,serif" font-size="14.00">wood 3cm &#45;qt: 0.0576</text>
+</g>
+<!-- cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0&#45;&gt;wood 3cm &#45;qt: 0.0576 -->
+<g id="edge10" class="edge">
+<title>cut bench seat &#45;qt: 1.0 &#45;&#45;&#45; raw bench seat &#45;qt: 1.0&#45;&gt;wood 3cm &#45;qt: 0.0576</title>
+<path fill="none" stroke="black" d="M605.84,-71.7C605.84,-63.98 605.84,-54.71 605.84,-46.11"/>
+<polygon fill="black" stroke="black" points="609.34,-46.1 605.84,-36.1 602.34,-46.1 609.34,-46.1"/>
+</g>
+<!-- threaded rod M16 &#45;qt: 1.0 -->
+<g id="node12" class="node">
+<title>threaded rod M16 &#45;qt: 1.0</title>
+<polygon fill="none" stroke="black" points="1099.61,-234 1035.72,-252 907.96,-252 844.08,-234 907.96,-216 1035.72,-216 1099.61,-234"/>
+<text text-anchor="middle" x="971.84" y="-229.8" font-family="Times,serif" font-size="14.00">threaded rod M16 &#45;qt: 1.0</text>
+</g>
+<!-- fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0&#45;&gt;threaded rod M16 &#45;qt: 1.0 -->
+<g id="edge12" class="edge">
+<title>fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0&#45;&gt;threaded rod M16 &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M971.84,-287.7C971.84,-279.98 971.84,-270.71 971.84,-262.11"/>
+<polygon fill="black" stroke="black" points="975.34,-262.1 971.84,-252.1 968.34,-262.1 975.34,-262.1"/>
+</g>
+<!-- drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0 -->
+<g id="node13" class="node">
+<title>drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="1327.84" cy="-234" rx="210.09" ry="18"/>
+<text text-anchor="middle" x="1327.84" y="-229.8" font-family="Times,serif" font-size="14.00">drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0</text>
+</g>
+<!-- fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0&#45;&gt;drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0 -->
+<g id="edge11" class="edge">
+<title>fix bolt M16 22 &#45;qt: 1.0 &#45;&#45;&#45; bench leg w/bolt &#45;qt: 1.0&#45;&gt;drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M1051.74,-289.29C1106.95,-278.43 1180.48,-263.98 1237.77,-252.71"/>
+<polygon fill="black" stroke="black" points="1238.77,-256.08 1247.91,-250.72 1237.42,-249.21 1238.77,-256.08"/>
+</g>
+<!-- polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0 -->
+<g id="node14" class="node">
+<title>polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="1327.84" cy="-162" rx="221.67" ry="18"/>
+<text text-anchor="middle" x="1327.84" y="-157.8" font-family="Times,serif" font-size="14.00">polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0</text>
+</g>
+<!-- drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0&#45;&gt;polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0 -->
+<g id="edge13" class="edge">
+<title>drill bench leg &#45;qt: 1.0 &#45;&#45;&#45; bench leg &#160;w/hole &#45;qt: 1.0&#45;&gt;polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M1327.84,-215.7C1327.84,-207.98 1327.84,-198.71 1327.84,-190.11"/>
+<polygon fill="black" stroke="black" points="1331.34,-190.1 1327.84,-180.1 1324.34,-190.1 1331.34,-190.1"/>
+</g>
+<!-- cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0 -->
+<g id="node15" class="node">
+<title>cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0</title>
+<ellipse fill="none" stroke="black" cx="1327.84" cy="-90" rx="191.55" ry="18"/>
+<text text-anchor="middle" x="1327.84" y="-85.8" font-family="Times,serif" font-size="14.00">cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0</text>
+</g>
+<!-- polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0&#45;&gt;cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0 -->
+<g id="edge14" class="edge">
+<title>polish bench leg &#45;qt: 1.0 &#45;&#45;&#45; polished bench leg &#45;qt: 1.0&#45;&gt;cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0</title>
+<path fill="none" stroke="black" d="M1327.84,-143.7C1327.84,-135.98 1327.84,-126.71 1327.84,-118.11"/>
+<polygon fill="black" stroke="black" points="1331.34,-118.1 1327.84,-108.1 1324.34,-118.1 1331.34,-118.1"/>
+</g>
+<!-- wood pole 4cm &#45;qt: 0.28 -->
+<g id="node16" class="node">
+<title>wood pole 4cm &#45;qt: 0.28</title>
+<polygon fill="none" stroke="black" points="1449.98,-18 1388.91,-36 1266.77,-36 1205.7,-18 1266.77,0 1388.91,0 1449.98,-18"/>
+<text text-anchor="middle" x="1327.84" y="-13.8" font-family="Times,serif" font-size="14.00">wood pole 4cm &#45;qt: 0.28</text>
+</g>
+<!-- cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0&#45;&gt;wood pole 4cm &#45;qt: 0.28 -->
+<g id="edge15" class="edge">
+<title>cut bench leg &#45;qt: 1.0 &#45;&#45;&#45; raw bench leg &#45;qt: 1.0&#45;&gt;wood pole 4cm &#45;qt: 0.28</title>
+<path fill="none" stroke="black" d="M1327.84,-71.7C1327.84,-63.98 1327.84,-54.71 1327.84,-46.11"/>
+<polygon fill="black" stroke="black" points="1331.34,-46.1 1327.84,-36.1 1324.34,-46.1 1331.34,-46.1"/>
+</g>
+</g>
+</svg>

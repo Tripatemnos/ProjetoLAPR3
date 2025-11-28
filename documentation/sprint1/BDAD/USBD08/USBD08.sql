@@ -1,0 +1,2 @@
+    SELECT DISTINCT opID, descriptionOP
+    FROM OPERATION;

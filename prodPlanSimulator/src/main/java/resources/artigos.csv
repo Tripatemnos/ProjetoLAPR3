@@ -1,0 +1,11 @@
+id_item,priority,name_oper1,name_oper2,name_oper3
+item1,1,cutting,drilling,polishing
+item2,2,drilling,polishing,assembly
+item3,1,cutting,painting,inspection
+item4,3,welding,assembly,packaging
+item5,2,painting,testing,shipping
+item6,1,cutting,drilling,assembly
+item7,3,inspection,packaging,shipping
+item8,2,testing,painting,drilling
+item9,1,cutting,polishing,testing
+item10,3,assembly,inspection,shipping

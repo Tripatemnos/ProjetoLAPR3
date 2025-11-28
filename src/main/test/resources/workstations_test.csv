@@ -1,0 +1,7 @@
+workstation;name_oper;time
+ws12;CUT;25
+ws21;DRILL;36
+ws31;SCREW;50
+ws41;POLISH;77
+ws51;VARNISH;316
+ws61;PACK;195

@@ -1,0 +1,38 @@
+@startuml
+skinparam monochrome true
+skinparam packageStyle rectangle
+skinparam shadowing false
+
+skinparam classAttributeIconSize 0
+
+hide circle
+hide methods
+
+title Domain Model USLP03
+
+
+class ProductOwner {
+    +startVisualizationRequest()
+}
+
+class Article {
+    +id: String
+    +name: String
+}
+
+class ProductStructure {
+    +id: String
+    +components: List<String>
+}
+
+class VisualizationRequest {
+    +requestDate: Date
+    +visualizationType: String
+}
+
+
+ProductOwner "1" -- "1..*" Article : manages
+Article "1" -- "1" ProductStructure : has
+ProductOwner "1" -- "1..*" VisualizationRequest : requests
+
+@enduml
